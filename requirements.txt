@@ -1,0 +1,13 @@
+# ComfyUI-CMDM dependencies
+# Install with: pip install -c /workspace/torch-constraint.txt -r requirements.txt
+# Do NOT list torch/torchvision — the image pins them (2.4.1+cu124).
+#
+# All present in the pod venv as of 2026-07-23; listed so a clean machine
+# (RunComfy) installs them too.
+numpy
+einops
+torchdiffeq>=0.2.5
+transformers
+huggingface_hub
+tqdm
+matplotlib
